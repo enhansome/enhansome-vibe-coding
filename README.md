@@ -68,12 +68,12 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 
 ## Plugins and Extensions
 
-* [continuedev/continue](https://github.com/continuedev/continue) ⭐ 36,588 | 🐛 857 | 🌐 TypeScript | 📅 2026-11-28 - Open-source AI code agent with IDE extensions, CLI tool, and source-controlled AI checks enforceable in CI.
-* [Tabby](https://github.com/TabbyML/tabby) ⭐ 33,948 | 🐛 350 | 🌐 Rust | 📅 2026-06-30 - Self-hosted AI coding assistant, open-source alternative to GitHub Copilot with code completion and repository-level context.
-* [avante.nvim](https://github.com/yetone/avante.nvim) ⭐ 18,212 | 🐛 40 | 🌐 Lua | 📅 2026-11-29 - Neovim plugin designed to emulate the behavior of the Cursor AI IDE with AI-driven code suggestions.
-* [copilot.vim](https://github.com/github/copilot.vim) ⭐ 11,728 | 🐛 84 | 🌐 Vim Script | 📅 2026-08-11 - Official GitHub Copilot plugin for Vim/Neovim.
-* [CodeCompanion.nvim](https://github.com/olimorris/codecompanion.nvim) ⭐ 6,961 | 🐛 20 | 🌐 Lua | 📅 2026-11-29 - Neovim plugin for AI-assisted coding with agents, slash commands, and multiple LLM support.
-* [Junie](https://github.com/JetBrains/Junie) ⭐ 580 | 🐛 27 | 🌐 Shell | 📅 2026-11-28 - LLM-agnostic coding agent by JetBrains for terminal, IDE, and CI/CD.
+* [continuedev/continue](https://github.com/continuedev/continue) ⭐ 36,591 | 🐛 858 | 🌐 TypeScript | 📅 2026-11-29 - Open-source AI code agent with IDE extensions, CLI tool, and source-controlled AI checks enforceable in CI.
+* [Tabby](https://github.com/TabbyML/tabby) ⭐ 33,945 | 🐛 350 | 🌐 Rust | 📅 2026-06-30 - Self-hosted AI coding assistant, open-source alternative to GitHub Copilot with code completion and repository-level context.
+* [avante.nvim](https://github.com/yetone/avante.nvim) ⭐ 18,218 | 🐛 38 | 🌐 Lua | 📅 2026-11-30 - Neovim plugin designed to emulate the behavior of the Cursor AI IDE with AI-driven code suggestions.
+* [copilot.vim](https://github.com/github/copilot.vim) ⭐ 11,730 | 🐛 84 | 🌐 Vim Script | 📅 2026-08-11 - Official GitHub Copilot plugin for Vim/Neovim.
+* [CodeCompanion.nvim](https://github.com/olimorris/codecompanion.nvim) ⭐ 6,960 | 🐛 20 | 🌐 Lua | 📅 2026-11-29 - Neovim plugin for AI-assisted coding with agents, slash commands, and multiple LLM support.
+* [Junie](https://github.com/JetBrains/Junie) ⭐ 581 | 🐛 27 | 🌐 Shell | 📅 2026-11-30 - LLM-agnostic coding agent by JetBrains for terminal, IDE, and CI/CD.
 * [backnotprop/prompt-tower](https://github.com/backnotprop/prompt-tower) ⭐ 395 | 🐛 12 | 🌐 TypeScript | 📅 2025-12-23 - A tool that helps you build prompts with many code blocks.
 * [Cline](https://cline.bot/) - Autonomous AI coding agent for VS Code that plans, creates files, runs builds, and fixes errors using MCP.
 * [Roo Code](https://roocode.com/) - AI dev team with multiple Modes (Code, Architect, Debug), Cloud Agents, and Slack/GitHub integration.
@@ -89,11 +89,11 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 
 ## Local Apps
 
-* [bolt.diy](https://github.com/stackblitz-labs/bolt.diy) ⭐ 20,153 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-21 - Open-source version of Bolt.new with Electron desktop apps, 19+ AI providers, and local model support via Ollama.
+* [bolt.diy](https://github.com/stackblitz-labs/bolt.diy) ⭐ 20,161 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-21 - Open-source version of Bolt.new with Electron desktop apps, 19+ AI providers, and local model support via Ollama.
 
-* [Superset](https://github.com/superset-sh/superset) ⭐ 16,925 | 🐛 1,307 | 🌐 TypeScript | 📅 2026-11-29 - Desktop app to orchestrate multiple AI coding agents in parallel (Claude Code, Codex, etc.) with Git worktree isolation.
+* [Superset](https://github.com/superset-sh/superset) ⭐ 16,984 | 🐛 1,309 | 🌐 TypeScript | 📅 2026-11-30 - Desktop app to orchestrate multiple AI coding agents in parallel (Claude Code, Codex, etc.) with Git worktree isolation.
 
-* [Parallel Code](https://github.com/johannesjo/parallel-code) ⭐ 1,108 | 🐛 56 | 🌐 TypeScript | 📅 2026-11-28 - Desktop app for running multiple AI coding agents (Claude Code, Codex CLI, Gemini CLI) simultaneously in isolated git worktrees.
+* [Parallel Code](https://github.com/johannesjo/parallel-code) ⭐ 1,110 | 🐛 57 | 🌐 TypeScript | 📅 2026-11-30 - Desktop app for running multiple AI coding agents (Claude Code, Codex CLI, Gemini CLI) simultaneously in isolated git worktrees.
 
 * [CCHub](https://github.com/Moresl/cchub) - Desktop app for managing the Claude Code ecosystem — MCP server marketplace, config profile switching, workflow templates, security audit, and autopilot. Built with Tauri + React + Rust.
 
@@ -101,28 +101,28 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 
 ## Command Line Tools
 
-* 🔥 [anthropics/claude-code](https://github.com/anthropics/claude-code) ⭐ 157,458 | 🐛 16,456 | 🌐 TypeScript | 📅 2026-11-29 - Coding agent that understands your codebase, automates tasks, explains code, and manages Git, all via natural language.
-* [OpenAI Codex CLI](https://github.com/openai/codex) ⭐ 136,743 | 🐛 28,877 | 🌐 Rust | 📅 2026-11-29 - OpenAI's coding agent in the terminal with Codex Cloud, IDE extension, and multi-model support.
-* [Gemini CLI](https://github.com/google-gemini/gemini-cli) ⭐ 109,352 | 🐛 767 | 🌐 TypeScript | 📅 2026-11-29 - An open-source AI agent from Google that brings the power of Gemini directly into your terminal. Generous free tier (60 req/min, 1000/day).
-* [OpenHands](https://github.com/All-Hands-AI/OpenHands) ⭐ 94,536 | 🐛 1,261 | 🌐 TypeScript | 📅 2026-11-29 - Open-source AI-driven development agent with CLI, GUI, and cloud modes, supporting Claude, GPT, and other models.
-* [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) ⭐ 31,026 | 🐛 2,607 | 🌐 TypeScript | 📅 2026-11-29 - "qwen-code is a coding agent that lives in digital world".
-* [charmbracelet/crush](https://github.com/charmbracelet/crush) ⭐ 29,220 | 🐛 599 | 🌐 Go | 📅 2026-11-29 - "The glamorous AI coding agent for your favourite terminal", multi-model with beautiful TUI.
-* [HKUDS/DeepCode](https://github.com/HKUDS/DeepCode) ⭐ 16,881 | 🐛 39 | 🌐 Python | 📅 2026-11-23 - Deep learning for code analysis and generation. Achieves SOTA on PaperBench.
+* 🔥 [anthropics/claude-code](https://github.com/anthropics/claude-code) ⭐ 157,585 | 🐛 16,032 | 🌐 TypeScript | 📅 2026-11-30 - Coding agent that understands your codebase, automates tasks, explains code, and manages Git, all via natural language.
+* [OpenAI Codex CLI](https://github.com/openai/codex) ⭐ 136,866 | 🐛 28,988 | 🌐 Rust | 📅 2026-11-30 - OpenAI's coding agent in the terminal with Codex Cloud, IDE extension, and multi-model support.
+* [Gemini CLI](https://github.com/google-gemini/gemini-cli) ⭐ 109,417 | 🐛 784 | 🌐 TypeScript | 📅 2026-11-30 - An open-source AI agent from Google that brings the power of Gemini directly into your terminal. Generous free tier (60 req/min, 1000/day).
+* [OpenHands](https://github.com/All-Hands-AI/OpenHands) ⭐ 94,603 | 🐛 1,254 | 🌐 TypeScript | 📅 2026-11-30 - Open-source AI-driven development agent with CLI, GUI, and cloud modes, supporting Claude, GPT, and other models.
+* [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) ⭐ 31,049 | 🐛 2,633 | 🌐 TypeScript | 📅 2026-11-30 - "qwen-code is a coding agent that lives in digital world".
+* [charmbracelet/crush](https://github.com/charmbracelet/crush) ⭐ 29,237 | 🐛 591 | 🌐 Go | 📅 2026-11-30 - "The glamorous AI coding agent for your favourite terminal", multi-model with beautiful TUI.
+* [HKUDS/DeepCode](https://github.com/HKUDS/DeepCode) ⭐ 16,882 | 🐛 47 | 🌐 Python | 📅 2026-11-30 - Deep learning for code analysis and generation. Achieves SOTA on PaperBench.
 * [Plandex](https://github.com/plandex-ai/plandex) ⭐ 15,934 | 🐛 71 | 🌐 Go | 📅 2025-10-03 - Terminal-based AI coding agent with REPL mode for planning and executing complex tasks across multiple files, 2M token context.
-* [GitHub Copilot CLI](https://github.com/github/copilot-cli) ⭐ 11,482 | 🐛 2,165 | 🌐 Python | 📅 2026-11-28 - Full agentic development environment in the terminal with Autopilot mode, multi-model support, and GitHub integration. GA since Feb 2026.
+* [GitHub Copilot CLI](https://github.com/github/copilot-cli) ⭐ 11,486 | 🐛 2,165 | 🌐 Python | 📅 2026-11-28 - Full agentic development environment in the terminal with Autopilot mode, multi-model support, and GitHub integration. GA since Feb 2026.
 * [kimi-cli](https://github.com/MoonshotAI/kimi-cli) ⚠️ Archived - Official command-line interface for Kimi, an AI assistant that helps with coding tasks and development workflows.
-* [claude-engineer](https://github.com/Doriandarko/claude-engineer) ⭐ 11,236 | 🐛 48 | 🌐 Python | 📅 2024-12-12 - A self-improving AI coding assistant CLI built on Claude that can generate and manage its own tools.
-* [aichat](https://github.com/sigoden/aichat) ⭐ 10,615 | 🐛 112 | 🌐 Rust | 📅 2026-02-23 - All-in-one LLM CLI tool featuring shell assistant, REPL mode, RAG, AI tools and agents, supporting 20+ providers.
-* [mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe) ⭐ 5,524 | 🐛 581 | 🌐 Python | 📅 2026-11-27 - Mistral AI's vibe coding tool.
-* [Cloudflare/vibesdk](https://github.com/cloudflare/vibesdk) ⭐ 5,491 | 🐛 22 | 🌐 TypeScript | 📅 2026-10-22 - Cloudflare's SDK for vibe coding.
-* [gptme](https://github.com/ErikBjare/gptme) ⭐ 4,498 | 🐛 126 | 🌐 Python | 📅 2026-11-29 - A personal AI agent in your terminal, equipped with local tools for coding, shell commands, file editing, and web browsing.
+* [claude-engineer](https://github.com/Doriandarko/claude-engineer) ⭐ 11,235 | 🐛 48 | 🌐 Python | 📅 2024-12-12 - A self-improving AI coding assistant CLI built on Claude that can generate and manage its own tools.
+* [aichat](https://github.com/sigoden/aichat) ⭐ 10,620 | 🐛 112 | 🌐 Rust | 📅 2026-02-23 - All-in-one LLM CLI tool featuring shell assistant, REPL mode, RAG, AI tools and agents, supporting 20+ providers.
+* [mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe) ⭐ 5,540 | 🐛 585 | 🌐 Python | 📅 2026-11-27 - Mistral AI's vibe coding tool.
+* [Cloudflare/vibesdk](https://github.com/cloudflare/vibesdk) ⭐ 5,492 | 🐛 22 | 🌐 TypeScript | 📅 2026-10-22 - Cloudflare's SDK for vibe coding.
+* [gptme](https://github.com/ErikBjare/gptme) ⭐ 4,498 | 🐛 118 | 🌐 Python | 📅 2026-11-30 - A personal AI agent in your terminal, equipped with local tools for coding, shell commands, file editing, and web browsing.
 * [superagent-ai/grok-cli](https://github.com/superagent-ai/grok-cli) ⭐ 3,521 | 🐛 36 | 🌐 TypeScript | 📅 2026-07-06 - Command-line interface for AI-powered coding assistance.
 * [ai-christianson/RA.Aid](https://github.com/ai-christianson/RA.Aid) ⭐ 2,223 | 🐛 61 | 🌐 Python | 📅 2026-01-30 - A standalone coding agent built on LangGraph's agent-based task execution framework.
-* [superagent-ai/vibekit](https://github.com/superagent-ai/vibekit) ⭐ 1,872 | 🐛 38 | 🌐 TypeScript | 📅 2026-01-13 - A toolkit for building vibe coding applications.
+* [superagent-ai/vibekit](https://github.com/superagent-ai/vibekit) ⭐ 1,871 | 🐛 38 | 🌐 TypeScript | 📅 2026-01-13 - A toolkit for building vibe coding applications.
 * [Gentleman-Programming/gentleman-guardian-angel](https://github.com/Gentleman-Programming/gentleman-guardian-angel) ⭐ 1,364 | 🐛 55 | 🌐 Shell | 📅 2026-07-08 - Provider-agnostic code review using AI. Use Claude, Gemini, Codex, Ollama to enforce your coding standards.
-* [pyscn](https://github.com/ludo-technologies/pyscn) ⭐ 1,121 | 🐛 7 | 🌐 Go | 📅 2026-11-26 - Code quality analyzer for vibe-coded Python. Detects dead code, clones, complexity issues, and coupling problems with MCP integration for AI assistants.
-* [onWatch](https://github.com/onllm-dev/onwatch) ⭐ 777 | 🐛 12 | 🌐 Go | 📅 2026-11-26 - Open-source Go CLI that tracks AI API quota usage across 7 providers (Anthropic, OpenAI, GitHub Copilot, MiniMax, and more). Works with Claude Code, Codex CLI, Cursor, Cline, and other vibe coding tools. Background daemon, <50MB RAM, zero telemetry.
-* [MyCoder.ai](https://github.com/drivecore/mycoder) ⭐ 569 | 🐛 61 | 🌐 TypeScript | 📅 2026-01-07 - Open source AI-powered coding assistant with Git and GitHub integration, featuring parallel execution and self-modification capabilities.
+* [pyscn](https://github.com/ludo-technologies/pyscn) ⭐ 1,122 | 🐛 7 | 🌐 Go | 📅 2026-11-26 - Code quality analyzer for vibe-coded Python. Detects dead code, clones, complexity issues, and coupling problems with MCP integration for AI assistants.
+* [onWatch](https://github.com/onllm-dev/onwatch) ⭐ 778 | 🐛 12 | 🌐 Go | 📅 2026-11-26 - Open-source Go CLI that tracks AI API quota usage across 7 providers (Anthropic, OpenAI, GitHub Copilot, MiniMax, and more). Works with Claude Code, Codex CLI, Cursor, Cline, and other vibe coding tools. Background daemon, <50MB RAM, zero telemetry.
+* [MyCoder.ai](https://github.com/drivecore/mycoder) ⭐ 568 | 🐛 61 | 🌐 TypeScript | 📅 2026-01-07 - Open source AI-powered coding assistant with Git and GitHub integration, featuring parallel execution and self-modification capabilities.
 * [langchain-code](https://github.com/zamalali/langchain-code) ⭐ 440 | 🐛 5 | 🌐 Python | 📅 2025-11-20 - LangChain-based coding agent for AI-assisted development. Supports Gemini, Anthropic, OpenAI, and Ollama.
 * [CodeSelect](https://github.com/maynetee/codeselect) ⭐ 237 | 🐛 1 | 🌐 Python | 📅 2026-09-24 - A Python-based command-line tool that efficiently communicates project source code to AIs.
 * [aider](https://aider.chat/) - AI pair programming in your terminal. Git-first with multi-file coordinated changes across 100+ languages.
@@ -133,22 +133,22 @@ English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](
 
 ## Task Management for AI Coding
 
-* 🔥 [vibe-kanban](https://github.com/BloopAI/vibe-kanban) ⭐ 28,850 | 🐛 536 | 🌐 Rust | 📅 2026-11-29 - A kanban board to manage and orchestrate AI coding agents. Supports 10+ coding agents.
-* [Claude Task Master](https://github.com/eyaltoledano/claude-task-master) ⭐ 28,570 | 🐛 214 | 🌐 JavaScript | 📅 2026-04-28 - An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.
-* [Archon](https://github.com/coleam00/Archon) ⭐ 24,025 | 🐛 279 | 🌐 TypeScript | 📅 2026-11-29 - Knowledge and task management backbone for AI coding assistants via MCP.
-* [CCPM (Claude Code PM)](https://github.com/automazeio/ccpm) ⭐ 8,477 | 🐛 1 | 🌐 Shell | 📅 2026-11-04 - Project management for Claude Code using GitHub Issues and Git worktrees for parallel agent execution.
-* [AI-DLC Workflows (AWS Labs)](https://github.com/awslabs/aidlc-workflows) ⭐ 6,307 | 🐛 333 | 🌐 TypeScript | 📅 2026-11-29 - AI-Driven Development Life Cycle workflow rules for coding agents. Supports Kiro, Q Developer, Cursor, Cline, Claude Code.
+* 🔥 [vibe-kanban](https://github.com/BloopAI/vibe-kanban) ⭐ 28,861 | 🐛 523 | 🌐 Rust | 📅 2026-11-30 - A kanban board to manage and orchestrate AI coding agents. Supports 10+ coding agents.
+* [Claude Task Master](https://github.com/eyaltoledano/claude-task-master) ⭐ 28,581 | 🐛 215 | 🌐 JavaScript | 📅 2026-04-28 - An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.
+* [Archon](https://github.com/coleam00/Archon) ⭐ 24,030 | 🐛 289 | 🌐 TypeScript | 📅 2026-11-30 - Knowledge and task management backbone for AI coding assistants via MCP.
+* [CCPM (Claude Code PM)](https://github.com/automazeio/ccpm) ⭐ 8,479 | 🐛 1 | 🌐 Shell | 📅 2026-11-04 - Project management for Claude Code using GitHub Issues and Git worktrees for parallel agent execution.
+* [AI-DLC Workflows (AWS Labs)](https://github.com/awslabs/aidlc-workflows) ⭐ 6,322 | 🐛 338 | 🌐 TypeScript | 📅 2026-11-30 - AI-Driven Development Life Cycle workflow rules for coding agents. Supports Kiro, Q Developer, Cursor, Cline, Claude Code.
 * [Boomerang Tasks](https://docs.roocode.com/features/boomerang-tasks) - Automatically break down complex projects into smaller, manageable pieces.
 
 ## Documentation for AI Coding
 
-* [Context7](https://github.com/upstash/context7) ⭐ 65,623 | 🐛 55 | 🌐 TypeScript | 📅 2026-11-28 - Delivers up-to-date, version-specific documentation directly into LLM prompts. MCP server + CLI.
-* [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) ⭐ 41,203 | 🐛 139 | 🌐 JavaScript | 📅 2026-05-30 - Curated collection of `.cursorrules` configuration files for the Cursor AI editor.
-* [EnzeD/vibe-coding](https://github.com/EnzeD/vibe-coding) ⭐ 4,817 | 🐛 0 | 📅 2026-05-25 - The Ultimate Guide to Vibe Coding with best practices and tips.
-* [KhazP/vibe-coding-prompt-template](https://github.com/KhazP/vibe-coding-prompt-template) ⭐ 3,276 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-17 - A prompt template for vibe coding.
+* [Context7](https://github.com/upstash/context7) ⭐ 65,683 | 🐛 56 | 🌐 TypeScript | 📅 2026-11-30 - Delivers up-to-date, version-specific documentation directly into LLM prompts. MCP server + CLI.
+* [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) ⭐ 41,202 | 🐛 141 | 🌐 JavaScript | 📅 2026-05-30 - Curated collection of `.cursorrules` configuration files for the Cursor AI editor.
+* [EnzeD/vibe-coding](https://github.com/EnzeD/vibe-coding) ⭐ 4,818 | 🐛 0 | 📅 2026-05-25 - The Ultimate Guide to Vibe Coding with best practices and tips.
+* [KhazP/vibe-coding-prompt-template](https://github.com/KhazP/vibe-coding-prompt-template) ⭐ 3,278 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-17 - A prompt template for vibe coding.
 * [llms.txt](https://github.com/AnswerDotAI/llms-txt) ⭐ 2,704 | 🐛 126 | 🌐 Jupyter Notebook | 📅 2026-11-28 - Standardized markdown file specification for making website documentation LLM-friendly.
-* [claude-reflect](https://github.com/BayramAnnakov/claude-reflect) ⭐ 1,992 | 🐛 17 | 🌐 Python | 📅 2026-10-03 - Self-learning system for Claude Code that captures corrections and syncs approved learnings to CLAUDE.md files.
-* [awesome-ralph](https://github.com/snwfdhmp/awesome-ralph) ⭐ 939 | 🐛 6 | 📅 2026-11-08 - A curated list of resources about Ralph, the vibe coding technique that runs vibe coding agents in automated loops until specifications are fulfilled.
+* [claude-reflect](https://github.com/BayramAnnakov/claude-reflect) ⭐ 1,995 | 🐛 17 | 🌐 Python | 📅 2026-10-03 - Self-learning system for Claude Code that captures corrections and syncs approved learnings to CLAUDE.md files.
+* [awesome-ralph](https://github.com/snwfdhmp/awesome-ralph) ⭐ 938 | 🐛 6 | 📅 2026-11-08 - A curated list of resources about Ralph, the vibe coding technique that runs vibe coding agents in automated loops until specifications are fulfilled.
 * [Claude Code Organizer](https://github.com/mcpware/claude-code-organizer) ⭐ 395 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-21 - Visual dashboard and MCP server to organize Claude Code memories, skills, MCP servers, and hooks with scope hierarchy and drag-and-drop.
 * [CodeGuide](https://www.codeguide.dev/) - Creates detailed Documentation for your AI Coding Projects.
 * [AGENTS.md](https://agents.md/) - A simple, open format for guiding coding agents, stewarded by the Linux Foundation.
@@ -195,4 +195,4 @@ Contributions welcome! Read the [contribution guidelines](CONTRIBUTING.md) first
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
